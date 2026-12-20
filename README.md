@@ -4,8 +4,6 @@
 
 > **Qué es y qué no es.** Es un *simulador de poder de voto*: nadie vota propuestas. El voto solo decide cómo se reparte entre los dos bandos una tesorería de tokens nuevos. El mercado (precio, comisiones, dividendos) es el andamio que hace que los agentes tengan algo que ganar y perder; no es un modelo realista de una economía.
 
-La idea original del proyecto, en palabras de su autor: *representar sistemas de votaciones con sistemas en claras desigualdades, como tres ballenas que poseen un alto porcentaje del poder frente a unos ciudadanos que poseen en carteras separadas el resto del poder.*
-
 ## Resultados principales
 
 Medida usada: **poder de voto del pueblo (%)**, es decir, qué parte del poder total tienen los 97 ciudadanos, promediada sobre 500 años de test sin ruido. Al empezar, las ballenas tienen el 52,7% de los tokens y, en la plutocracia, el pueblo parte cerca del 47% del poder (media del primer año de test).
